@@ -1,0 +1,24 @@
+Vitamin C Serum, Garnier,1330, 500.0, France
+Skin Cleanser, Cetaphil,71, 480.0, Switzerland
+Sunscreen, Aqualogica,193, 700.0, India
+Luxury Face Serum, La Mer,49, 22000.0, USA
+Night Cream, Estee Lauder, 30, 15000.0, USA
+Caviar  Mask, Christian Dior,97, 12000.0, France
+Anti-Aging Cream, SK-II, 50, 25000.0, Japan
+Platinum Eye Cream, Guerlain, 30, 30000.0, France
+Luxury Facial Oil, Shiseido, 30, 18000.0, Japan
+Whitening Serum, Dr. Dennis,70, 10000.0, USA
+Premium  Oil, Kerastase, 100, 8000.0, France
+Rose Gold Mist, Fenty Beauty, 150, 6000.0, USA
+Luxury Body Butter, Jo Malone, 200, 11000.0, UK
+Radiance Mask, Tata Harper, 100, 12000.0, USA
+Crystal Face Cream, Chanel, 50, 24000.0, France
+Gold Elixir, 111Skin, 30, 15000.0, UK
+Collagen Serum, Lancôme, 50, 7000.0, France
+Jasmine Lotion, Tom Ford, 200, 9500.0, USA
+Facial Mist, Vintner's, 150, 8500.0, USA
+Hydrating Cream, Tatcha, 50, 13000.0, Japan
+Nivea cream,Nivea,100,280.0,usa
+sunscream,joy,100,200.0,Nepal
+nivea ,johnson,200,2000.0,india
+sine cream,sine co,84,1200.0,nepal
